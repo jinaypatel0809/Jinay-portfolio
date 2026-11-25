@@ -43,6 +43,7 @@ import TravelBooking from './assets/work_logo/Project 7.png'
 import Zomato from './assets/work_logo/Zomato.png'
 import CalculatorApp from './assets/work_logo/Calculator App.png'
 import Ecommerce1 from './assets/work_logo/Ecommerce.png'
+import ChatApplication from './assets/work_logo/Chat Application.png'
 //Certificates Section
 import Image from './assets/certificate_logo/Certificate1.png'
 import Image1 from './assets/certificate_logo/Certificate2.png'
@@ -293,5 +294,16 @@ export const SkillsInfo = [
       tags: ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express.js", "Mongodb"],
       github: "https://github.com/jinaypatel0809/Ecommerce-Website-using-Full-Stack.git",
       webapp: "https://ecommerce-website-using-full-stack.vercel.app/",
+    },
+
+    {
+      id: 9,
+      title: "Full Stack Chat Application",
+      description:
+        "A modern full-stack real-time chat application that allows users to communicate instantly through one-to-one messaging. Features secure authentication, live messaging, user search, online/offline status, and a responsive chat interface.",
+      image: ChatApplication,
+      tags: ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express.js", "Mongodb"],
+      github: "https://github.com/jinaypatel0809/Real-Time-Chat-Application.git",
+      webapp: "https://real-time-chat-application-gules-phi.vercel.app/",
     },
   ];  
