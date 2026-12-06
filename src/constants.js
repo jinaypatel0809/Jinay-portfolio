@@ -44,7 +44,6 @@ import Zomato from './assets/work_logo/Zomato.png'
 import CalculatorApp from './assets/work_logo/Calculator App.png'
 import Ecommerce1 from './assets/work_logo/Ecommerce.png'
 import ChatApplication from './assets/work_logo/Chat Application.png'
-import KanbanPro from './assets/work_logo/KanbanPro.png'
 import RealEstate from './assets/work_logo/Real-Estate.png'
 //Certificates Section
 import Image from './assets/certificate_logo/Certificate1.png'
@@ -307,17 +306,6 @@ export const SkillsInfo = [
       tags: ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express.js", "Mongodb"],
       github: "https://github.com/jinaypatel0809/Real-Time-Chat-Application.git",
       webapp: "https://real-time-chat-application-gules-phi.vercel.app/",
-    },
-
-    {
-      id: 11,
-      title: "Full Stack KanbanPro Application",
-      description:
-        "A modern full-stack project management application designed to help users organize projects, manage tasks, and track work progress efficiently. KanbanPro provides an intuitive Kanban board interface to streamline workflows, improve productivity, and manage team activities.",
-      image: KanbanPro,
-      tags: ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express.js", "Mongodb"],
-      github: "https://github.com/jinaypatel0809/KanbanPro-Full-Stack-Project.git",
-      webapp: "https://kanban-pro-full-stack-project.vercel.app/",
     },
 
     {
