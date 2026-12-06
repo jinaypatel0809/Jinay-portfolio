@@ -44,7 +44,7 @@ import Zomato from './assets/work_logo/Zomato.png'
 import CalculatorApp from './assets/work_logo/Calculator App.png'
 import Ecommerce1 from './assets/work_logo/Ecommerce.png'
 import ChatApplication from './assets/work_logo/Chat Application.png'
-import KanbanPro from './assets/work_logo/KabbanPro.png'
+import KanbanPro from './assets/work_logo/KanbanPro.png'
 import RealEstate from './assets/work_logo/Real-Estate.png'
 //Certificates Section
 import Image from './assets/certificate_logo/Certificate1.png'
