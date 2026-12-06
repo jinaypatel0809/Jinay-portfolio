@@ -45,6 +45,7 @@ import CalculatorApp from './assets/work_logo/Calculator App.png'
 import Ecommerce1 from './assets/work_logo/Ecommerce.png'
 import ChatApplication from './assets/work_logo/Chat Application.png'
 import KanbanPro from './assets/work_logo/KabbanPro.png'
+import RealEstate from './assets/work_logo/Real-Estate.png'
 //Certificates Section
 import Image from './assets/certificate_logo/Certificate1.png'
 import Image1 from './assets/certificate_logo/Certificate2.png'
@@ -317,5 +318,16 @@ export const SkillsInfo = [
       tags: ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express.js", "Mongodb"],
       github: "https://github.com/jinaypatel0809/KanbanPro-Full-Stack-Project.git",
       webapp: "https://kanban-pro-full-stack-project.vercel.app/",
+    },
+
+    {
+      id: 12,
+      title: "Full Stack Real-Estate Website",
+      description:
+        "Developed a modern and responsive Real Estate Website that allows users to explore, search, and view properties available for sale and rent. The website provides an intuitive user interface with detailed property information, images, pricing, and location details.",
+      image: RealEstate,
+      tags: ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express.js", "Mongodb"],
+      github: "https://github.com/jinaypatel0809/Real-Estate-Website-Using-Full-Stack.git",
+      webapp: "https://real-estate-website-using-full-stac.vercel.app/",
     },
   ];  
